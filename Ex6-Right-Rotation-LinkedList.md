@@ -9,7 +9,7 @@ Display the rotated linked list.
 1. Read n values to build the linked list and read k.
 2. Find the length of the list and reach the last node.
 3. Make the list circular by connecting last node to head.
-4. Move length − (k % length) steps to find new tail.
+4. Move length âˆ’ (k % length) steps to find new tail.
 5. Break the circle and print the list from the new head.
    
 
@@ -17,8 +17,8 @@ Display the rotated linked list.
 ```
 /*
 Program to  Right Rotation LinkedList
-Developed by: DHARSHINI S N
-RegisterNumber: 212224230062
+Developed by: Keerthan D
+RegisterNumber: 212224240075
 
 
 import java.util.Scanner;

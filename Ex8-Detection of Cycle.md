@@ -12,7 +12,7 @@ If there is no cycle, the program should return null without modifying the linke
 
 4.Move slow to head, keep fast at meeting point.
 
-5.Move both one step at a time until they meet — this node is the cycle start.
+5.Move both one step at a time until they meet â€” this node is the cycle start.
 
 
 ## Program:
@@ -20,8 +20,8 @@ If there is no cycle, the program should return null without modifying the linke
  /*
 program that detects a cycle in a linked list and returns the node where the cycle begins.
 If there is no cycle, the program should return null without modifying the linked list.
-Developed by: DHARSHINI S N
-RegisterNumber: 212224230062
+Developed by: Keerthan D
+RegisterNumber: 212224240075
 
 */
 class DetectCycle {
